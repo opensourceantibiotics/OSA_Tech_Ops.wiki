@@ -13,7 +13,7 @@ If the free base OSA_000123_XX_01 were made again as the HCl salt, its code woul
 
 This convention was discussed in https://github.com/opensourceantibiotics/murligase/issues/9
 
-The [OSA Compound Master List](https://docs.google.com/spreadsheets/d/1fAxwae9W--0BLCLU1KIGdXcVGvxiLiO7VxjKoEO2XHE/edit?usp=sharing) should be used to determine the molecule number to be used, and to check for any duplicates.
+The [OSA Compound Master List](https://docs.google.com/spreadsheets/d/168-a1_l51Nfbms67eG8zU8p-EhEtEO26FUzRInbu7fY/edit?usp=sharing) should be used to determine the molecule number to be used, and to check for any duplicates.
 
 
 
